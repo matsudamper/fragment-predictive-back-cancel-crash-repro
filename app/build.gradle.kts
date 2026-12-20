@@ -80,7 +80,7 @@ android {
 }
 
 dependencies {
-    implementation("androidx.fragment:fragment-ktx:1.9.1")
+    implementation("androidx.fragment:fragment-ktx:1.9.2")
     implementation("androidx.activity:activity:1.13.0")
     implementation("androidx.viewpager2:viewpager2:1.1.0")
 
